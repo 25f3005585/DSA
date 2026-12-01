@@ -1,10 +1,15 @@
 class Solution:
-    memo = {}
     def climbStairs(self, n: int) -> int:
-        if n <= 2:
+        if n <= 3:
             return n
+        dp = [-1] * (n + 1)
         
-        if n not in self.memo:
-            self.memo[n] = self.climbStairs(n-1) + self.climbStairs(n-2)
+        dp[1] = 1
+        dp[2] = 2
+        dp[3] = 3
+
+        for i in range(4, n+1):
+            dp[i] = dp[i-1] + dp[i-2]
+
         
-        return self.memo[n]
+        return dp[n]
