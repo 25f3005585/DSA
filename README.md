@@ -331,6 +331,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [2149-rearrange-array-elements-by-sign](https://github.com/ayushdixit23/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/ayushdixit23/DSA/tree/master/2396-strictly-palindromic-number) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ayushdixit23/DSA/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ayushdixit23/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -586,6 +587,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/ayushdixit23/DSA/tree/master/2096-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/ayushdixit23/DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ayushdixit23/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ayushdixit23/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
