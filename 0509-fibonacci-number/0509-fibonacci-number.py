@@ -1,17 +1,31 @@
 class Solution:
+    # Recursion + memorization
+    # def fib(self, n: int) -> int:
+    #     dp = [-1] * (n + 1)
+
+    #     def recursion(n):
+    #         if n <= 1:
+    #             dp[n] = n
+    #             return dp[n]
+
+    #         if dp[n] != -1:
+    #             return dp[n]
+
+    #         dp[n] = recursion(n - 1) + recursion(n - 2)
+    #         return dp[n]
+
+    #     dp[n] = recursion(n)
+    #     return dp[n]
+
+    # Tabulation
     def fib(self, n: int) -> int:
+        if n <= 1:
+            return n
         dp = [-1] * (n + 1)
+        dp[0] = 0
+        dp[1] = 1
 
-        def recursion(n):
-            if n <= 1:
-                dp[n] = n
-                return dp[n]
+        for i in range(2, n + 1):
+            dp[i] = dp[i - 1] + dp[i - 2]
 
-            if dp[n] != -1:
-                return dp[n]
-
-            dp[n] = recursion(n - 1) + recursion(n - 2)
-            return dp[n]
-
-        dp[n] = recursion(n)
         return dp[n]
