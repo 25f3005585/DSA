@@ -27,6 +27,27 @@ class Solution:
 
     #     return self.recursion(nums, 0, n, dp)
 
+    # def rob(self, nums: list[int]) -> int:
+    #     n = len(nums)
+
+    #     if n == 1:
+    #         return nums[0]
+
+    #     if n == 2:
+    #         return max(nums[0], nums[1])
+
+    #     dp = [-1] * (n + 2)
+    #     dp[n+1] = 0
+    #     dp[n] = 0
+
+    #     for i in range(n-1, -1, -1):
+    #         rob = nums[i] + dp[i+2]
+    #         skip = dp[i+1]
+
+    #         dp[i] = max(rob, skip)
+
+    #     return dp[0]
+
     def rob(self, nums: list[int]) -> int:
         n = len(nums)
 
@@ -35,15 +56,13 @@ class Solution:
 
         if n == 2:
             return max(nums[0], nums[1])
-
-        dp = [-1] * (n + 2)
-        dp[n+1] = 0
-        dp[n] = 0
+        
+        next2 = 0
+        next1 = 0
 
         for i in range(n-1, -1, -1):
-            rob = nums[i] + dp[i+2]
-            skip = dp[i+1]
+            curr = max(nums[i] + next2, next1)
+            next2 = next1
+            next1 = curr
 
-            dp[i] = max(rob, skip)
-
-        return dp[0]
+        return next1
