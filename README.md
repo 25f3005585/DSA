@@ -391,6 +391,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [0043-multiply-strings](https://github.com/ayushdixit23/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/ayushdixit23/DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/ayushdixit23/DSA/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/ayushdixit23/DSA/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/ayushdixit23/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ayushdixit23/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ayushdixit23/DSA/tree/master/0189-rotate-array) |
@@ -501,6 +502,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [0045-jump-game-ii](https://github.com/ayushdixit23/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ayushdixit23/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ayushdixit23/DSA/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/ayushdixit23/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ayushdixit23/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/ayushdixit23/DSA/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/ayushdixit23/DSA/tree/master/0091-decode-ways) |
@@ -1518,4 +1520,8 @@ My solutions to LeetCode data structures and algorithms problems.
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/ayushdixit23/DSA/tree/master/1192-critical-connections-in-a-network) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ayushdixit23/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
