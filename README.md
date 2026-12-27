@@ -96,6 +96,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [0455-assign-cookies](https://github.com/ayushdixit23/DSA/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/ayushdixit23/DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/ayushdixit23/DSA/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/ayushdixit23/DSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/ayushdixit23/DSA/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/ayushdixit23/DSA/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/ayushdixit23/DSA/tree/master/0503-next-greater-element-ii) |
@@ -532,6 +533,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [0410-split-array-largest-sum](https://github.com/ayushdixit23/DSA/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushdixit23/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/ayushdixit23/DSA/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/ayushdixit23/DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/ayushdixit23/DSA/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/ayushdixit23/DSA/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/ayushdixit23/DSA/tree/master/0647-palindromic-substrings) |
@@ -1052,6 +1054,7 @@ My solutions to LeetCode data structures and algorithms problems.
 | [0257-binary-tree-paths](https://github.com/ayushdixit23/DSA/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/ayushdixit23/DSA/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/ayushdixit23/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/ayushdixit23/DSA/tree/master/0494-target-sum) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ayushdixit23/DSA/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Quicksort
 |  |
@@ -1553,8 +1556,10 @@ My solutions to LeetCode data structures and algorithms problems.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushdixit23/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/ayushdixit23/DSA/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushdixit23/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/ayushdixit23/DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
